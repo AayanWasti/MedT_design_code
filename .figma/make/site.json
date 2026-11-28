@@ -1,0 +1,10 @@
+{
+  "description": "Showcases MED-T’s medical engineering projects, documented progress, team, and events while helping sponsors and collaborators explore partnership opportunities and get in touch.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
